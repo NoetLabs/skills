@@ -1,0 +1,34 @@
+{
+  "manual_web_confirmed": {
+    "remote_competition_created": false,
+    "settings_readback_verified": false,
+    "pages_readback_verified": false,
+    "public_data_uploaded": false,
+    "metric_configured": false,
+    "solution_ready": false,
+    "deadline_verified": false,
+    "pages_published": false,
+    "launch_checklist_passed": false,
+    "perfect_sandbox_score": null,
+    "zero_sandbox_score": null,
+    "random_sandbox_score": null,
+    "web_settings": {
+      "notebooks_enabled": null,
+      "rules_required": null,
+      "code_competition": null,
+      "submissions_enabled": null,
+      "daily_submissions": null,
+      "final_submissions": null,
+      "max_team_size": null,
+      "who_can_join": null,
+      "dataset_license": null
+    }
+  },
+  "post_launch_checks": {
+    "notebook_kernel_complete": false,
+    "notebook_output_valid": false,
+    "notebook_sandbox_complete": false,
+    "baseline_csv_sandbox_score": null,
+    "baseline_visible_to_participants": false
+  }
+}

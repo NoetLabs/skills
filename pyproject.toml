@@ -1,0 +1,19 @@
+[project]
+name = "skills-dev"
+version = "0.1.0"
+description = "Development and test dependencies for the skills in this repository"
+requires-python = ">=3.11"
+# These cover the create-kaggle-inclass tests. When a second skill lands, move
+# per-skill dependencies into [dependency-groups] so one heavy skill does not
+# burden the others (uv sync --group <skill>).
+dependencies = [
+    "kaggle>=2.2.6",
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "pyarrow>=14",
+    "PyYAML>=6.0",
+    "scikit-learn>=1.3",
+]
+
+[tool.uv]
+package = false

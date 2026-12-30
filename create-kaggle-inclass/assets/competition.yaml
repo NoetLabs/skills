@@ -1,0 +1,51 @@
+competition:
+  title: "{{title}}"
+  slug: "{{slug}}"
+  brief_description: "{{brief}}"
+  kaggle_username: "{{kaggle_username}}"
+  privacy: "PRIVATE"
+  deadline: "{{deadline}}"
+  metric:
+    # display_name 必须与网页 Host → Evaluation Metric 中选择的官方指标一致；
+    # local_check 只能取 _common.KNOWN_LOCAL_CHECKS 中的值。
+    display_name: "Matthews Corrcoef"
+    local_check: "mcc"
+    perfect_score: 1.0
+    zero_score: 0.0
+  notebooks_enabled: true
+  code_competition: false
+  rules_required: true
+  submissions_enabled: true
+  daily_submissions: 2
+  final_submissions: 1
+  max_team_size: 2
+  who_can_join: "link"
+  dataset_license: "CC0"
+
+data:
+  task_type: "binary"
+  # train / test 可以写成路径列表，按角色声明多份文件；本 Skill 不做拼接或表关联。
+  id_column: "id"
+  target_column: "target"
+  usage_column: "Usage"
+  train: "train.csv"
+  test: "test.csv"
+  sample_submission: "sample_submission.csv"
+  solution: "solution.csv"
+  public_files:
+    - "train.csv"
+    - "test.csv"
+    - "sample_submission.csv"
+    - "data_dictionary.md"
+
+baseline:
+  enabled: true
+  mode: "generated"
+  # private before launch: a public notebook bound to a private competition is
+  # rejected by Kaggle with 403 SaveKernel. Public visibility is a post-launch step.
+  visibility: "private"
+  model: "logistic_regression"
+  validation_fraction: 0.2
+  random_state: 42
+  notebook_slug: "{{slug}}-baseline"
+  notebook_title: "{{notebook_title}}"
